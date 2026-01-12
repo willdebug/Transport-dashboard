@@ -76,8 +76,14 @@
 
 .date {
   position: absolute;
+<<<<<<< HEAD
   margin-top: -20vw;
   padding-left: 20vw;
+=======
+  margin-top: -17vw;
+  padding-left: 17vw;
+	width: fit-content;
+>>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
   color: white;
   font-weight: bolder;
   font-size: 1.5vw;
@@ -126,7 +132,10 @@
 
 .distype {
   color: white;
+<<<<<<< HEAD
   padding: 1vw;
+=======
+>>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
   justify-self: center;
 }
 
@@ -151,9 +160,14 @@
   margin: auto;
   max-height: fit-content;
   font-weight: bolder;
+<<<<<<< HEAD
 
   bottom: 1vw;
   position: absolute;
+=======
+	height : fit-content;  
+  bottom: 1vw;
+>>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
 
 
 
@@ -163,6 +177,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
+<<<<<<< HEAD
   height: 8vw;
   margin: auto;
   width: 46vw;
@@ -172,6 +187,15 @@
   bottom: 2vw;
   left: 1vw;
   overflow-y: auto;
+=======
+  height: 5vw;
+  margin: auto;
+  width: 46vw;
+  gap: 200vw;
+  position: absolute;
+  bottom: 2vw;
+  left: 1vw;
+>>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
   padding-bottom: -5vw;
   scroll-snap-type: y mandatory;
   scrollbar-width: none;
@@ -265,7 +289,11 @@ body {
   padding: 5px;
   color: red;
   font-weight: bolder;
+<<<<<<< HEAD
   animation: flash 2s ease-in-out infinite;
+=======
+  animation: blinker 1s linear infinite alternate;
+>>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
 
 }
 
@@ -383,3 +411,12 @@ body {
 #page {
   overflow-y: hidden;
 }
+<<<<<<< HEAD
+=======
+
+@keyframes blinker {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+>>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd

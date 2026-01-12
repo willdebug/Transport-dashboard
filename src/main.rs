@@ -1,3 +1,4 @@
+#![allow(non_snake_case)]
 use aletheia::enums::Field;
 use axum::{Json, Router, routing::get};
 use chrono::Local;
