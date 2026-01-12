@@ -252,12 +252,7 @@ function App() {
       <Bus />
       <Trainbattersea></Trainbattersea>
       <Trainqueenstown></Trainqueenstown>
-<<<<<<< HEAD
       <Disruption />
-      <News />
-=======
-      <Disruption/>
->>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
     </div>
   );
 }
@@ -359,11 +354,7 @@ function Trainbattersea() {
     <div className="buscontainer">
       <img className="southernimage" src="https://www.clipartmax.com/png/middle/61-615799_southern-railway-uk-logo.png" alt="Southern Railway Uk Logo@clipartmax.com"></img>
       {bus.length === 0
-<<<<<<< HEAD
-        ? <p>Loading buses...</p>
-=======
         ? <p>Loading trains...</p>
->>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
         : (
           <table className="bus-table">
             <thead>
@@ -411,11 +402,7 @@ function Trainqueenstown() {
     <div className="buscontainer">
       <img className="image" src={logo} alt="logo" />
       {bus.length === 0
-<<<<<<< HEAD
-        ? <p>Loading buses...</p>
-=======
         ? <p>Loading trains...</p>
->>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
         : (
           <table className="bus-table">
             <thead>
@@ -447,11 +434,7 @@ function Trainqueenstown() {
 function Time() {
   let time = new Date();
   let hours = time.getHours();
-<<<<<<< HEAD
-  let minutes = time.getMinutes();
-=======
   const minutes = String(time.getMinutes()).padStart(2, "0");
->>>>>>> 4d679f20134978df119ae69267ac361bfe0387fd
   let month = time.getMonth();
   let day = time.getDate();
   let year = time.getFullYear();
