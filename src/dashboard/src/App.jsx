@@ -252,8 +252,7 @@ function App() {
       <Bus />
       <Trainbattersea></Trainbattersea>
       <Trainqueenstown></Trainqueenstown>
-      <Disruption />
-      <News />
+      <Disruption/>
     </div>
   );
 }
@@ -355,7 +354,7 @@ function Trainbattersea() {
     <div className="buscontainer">
       <img className="southernimage" src="https://www.clipartmax.com/png/middle/61-615799_southern-railway-uk-logo.png" alt="Southern Railway Uk Logo@clipartmax.com"></img>
       {bus.length === 0
-        ? <p>Loading buses...</p>
+        ? <p>Loading trains...</p>
         : (
           <table className="bus-table">
             <thead>
@@ -403,7 +402,7 @@ function Trainqueenstown() {
     <div className="buscontainer">
       <img className="image" src={logo} alt="logo" />
       {bus.length === 0
-        ? <p>Loading buses...</p>
+        ? <p>Loading trains...</p>
         : (
           <table className="bus-table">
             <thead>
@@ -435,7 +434,7 @@ function Trainqueenstown() {
 function Time() {
   let time = new Date();
   let hours = time.getHours();
-  let minutes = time.getMinutes();
+  const minutes = String(time.getMinutes()).padStart(2, "0");
   let month = time.getMonth();
   let day = time.getDate();
   let year = time.getFullYear();
