@@ -1,368 +1,365 @@
+* {
+	font-family: "Google Sans Flex";
+}
+
 .buscontainer {
-  display: flex;
-  flex-direction: column;
-  border-radius: 10px;
-  background-color: rgba(22, 33, 62, 1);
-  max-width: 45vw;
-  min-width: 45vw;
-  margin: 1.5vh;
-  flex-wrap: wrap;
-  box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
-  padding-top: 1vh;
+	display: flex;
+	flex-direction: column;
+	border-radius: 10px;
+	background-color: rgba(22, 33, 62, 1);
+	max-width: 45vw;
+	min-width: 45vw;
+	margin: 1.5vh;
+	flex-wrap: wrap;
+	box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
+	padding-top: 1vh;
 
 }
 
 .tickorcross {
-  width: 1.5vw;
-  height: auto;
+	width: 1.5vw;
+	height: auto;
 
 }
 
 .binicon {
-  width: 1.5vw;
-  height: auto;
+	width: 1.5vw;
+	height: auto;
 }
 
 .binpanel {
-  box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
-  border-radius: 10px;
-  display: flex;
-  flex-direction: row;
-  width: 40vw;
+	box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
+	border-radius: 10px;
+	display: flex;
+	flex-direction: row;
+	width: 40vw;
 }
 
 .smaller_icons {
-  display: flex;
-  flex-direction: row;
-  width: 46vw;
-  justify-content: space-evenly;
-  align-items: center;
-  height: fit-content;
-  flex-wrap: nowrap;
+	display: flex;
+	flex-direction: row;
+	width: 46vw;
+	justify-content: space-evenly;
+	align-items: center;
+	height: fit-content;
+	flex-wrap: nowrap;
 }
 
 .feelsicon {
-  width: 2vw;
-  height: auto;
+	width: 2vw;
+	height: auto;
 }
 
 .feels {
-  color: white;
+	color: white;
 
 }
 
 .imagecontainer {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  border-radius: 10px;
-  background-color: rgba(22, 33, 62, 1);
-  max-width: 45vw;
-  min-width: 45vw;
-  margin: 1.5vh;
-  box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	border-radius: 10px;
+	background-color: rgba(22, 33, 62, 1);
+	max-width: 45vw;
+	min-width: 45vw;
+	margin: 1.5vh;
+	box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
 
 
 }
 
 .rainprobicon {
-  width: 2vw;
-  height: auto;
+	width: 2vw;
+	height: auto;
 }
 
 .rainprob {
-  color: white;
+	color: white;
 }
 
 .date {
-  position: absolute;
+	position: absolute;
 
-  margin-top: -17vw;
-  padding-left: 17vw;
+	margin-top: -17vw;
+	padding-left: 17vw;
 	width: fit-content;
- color: white;
-  font-weight: bolder;
-  font-size: 1.5vw;
+	color: white;
+	font-weight: bolder;
+	font-size: 1.5vw;
 }
 
 .temperature {
-  font-size: 4vw;
-  color: white;
-  margin-left: -15vw;
-  margin-top: 2vw;
+	font-size: 4vw;
+	color: white;
+	margin-left: -15vw;
+	margin-top: 2vw;
 }
 
 .smalliconhumidity {
-  width: 2vw;
-  height: auto;
+	width: 2vw;
+	height: auto;
 }
 
 .humidity {
-  color: white;
+	color: white;
 }
 
 .weathericon {
-  height: auto;
-  width: 20vw;
-  padding-right: 15vw;
-  margin-top: -2vh;
-  object-fit: scale-down;
+	height: auto;
+	width: 20vw;
+	padding-right: 15vw;
+	margin-top: -2vh;
+	object-fit: scale-down;
 
 }
 
 .status {
-  width: 45vw;
-  height: auto;
+	width: 45vw;
+	height: auto;
+
 }
 
 .lineicon {
-  border-top-left-radius: 10px;
-  border-bottom-left-radius: 10px;
+	border-top-left-radius: 10px;
+	border-bottom-left-radius: 10px;
+	height: 45px;
+	width: 45px;
 }
 
 .linename {
-  padding: 1vw;
-  justify-self: center;
+	padding: 1vw;
+	justify-self: center;
 
 }
 
 .distype {
-  color: white;
-  padding: 1vw;
-  justify-self: center;
+	color: white;
+	padding: 1vw;
+	justify-self: center;
 }
 
 .disruption {
-  color: white;
-  padding: 1vw;
-  justify-self: center;
-  display: flex;
-  flex-direction: column;
+	color: white;
+	padding: 1vw;
+	justify-self: center;
+	display: flex;
+	flex-direction: column;
+	margin-right: -5px;
 }
 
 .disruptionrow {
-  display: flex;
-  flex-direction: row;
-  border-radius: 10px;
-  align-items: center;
-  justify-content: space-between;
-  background-color: rgba(22, 33, 62, 1);
-  max-width: 46vw;
-  min-width: 46vw;
-  box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
-  margin: auto;
-  max-height: fit-content;
-  font-weight: bolder;
-height : fit-content;  
-  bottom: 1vw;
-
-
-
+	display: flex;
+	flex-direction: row;
+	border-radius: 10px;
+	align-items: center;
+	justify-content: space-between;
+	background-color: rgba(22, 33, 62, 1);
+	width: 1000px;
+	height: 45px;
+	box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
+	margin: auto;
+	max-height: fit-content;
+	font-weight: bolder;
+	height: fit-content;
+	padding-top: 10000px;
+	padding-bottom: 10000px;
 }
 
 .disruptions {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  height: 8vw;
-  height: 5vw;
-  margin: auto;
-  width: 46vw;
-  gap: 200vw;
-  position: absolute;
-  bottom: 2vw;
-  left: 1vw;
-  overflow-y: auto;
-  padding-bottom: -5vw;
-  scroll-snap-type: y mandatory;
-  scrollbar-width: none;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	height: 45px;
+	width: 500px;
+	overflow-y: auto;
+	scrollbar-width: none;
 
 
 }
 
 html {
-  overflow: hidden;
+	overflow: hidden;
 }
 
 
 .whole {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  column-gap: 4vw;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	column-gap: 4vw;
 
 
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
 .row {
-  display: flex;
-  flex-direction: row;
+	display: flex;
+	flex-direction: row;
 
 
 }
 
 .bus-table th,
 .bus-table td {
-  padding: 10px;
-  text-align: left;
-  border-bottom: 1px solid #333;
+	padding: 10px;
+	text-align: left;
+	border-bottom: 1px solid #333;
 }
 
 .bus-table th {
-  color: white;
+	color: white;
 }
 
 
 .line {
-  color: white;
-  padding: 5px;
-  font-weight: bolder;
+	color: white;
+	padding: 5px;
+	font-weight: bolder;
 }
 
 .time {
-  padding: 5px;
-  color: white;
-  font-weight: bolder;
+	padding: 5px;
+	color: white;
+	font-weight: bolder;
 }
 
 body {
-  background-color: rgb(26, 26, 46);
-  width: 100vw;
-  height: 100vh;
+	background-color: rgb(26, 26, 46);
+	width: 100vw;
+	height: 100vh;
 }
 
 
 
 .destination {
-  color: white;
-  padding: 5px;
-  font-weight: bolder;
+	color: white;
+	padding: 5px;
+	font-weight: bolder;
 }
 
 .image {
-  height: auto;
-  width: 15vw;
-  padding: 5px;
-  padding-left: 10px;
-  padding-bottom: 10px;
-  padding-top: 10px;
+	height: auto;
+	width: 15vw;
+	padding: 5px;
+	padding-left: 10px;
+	padding-bottom: 10px;
+	padding-top: 10px;
 
 }
 
 .imagebus {
-  width: 7vw;
-  height: auto;
-  padding: 5px;
+	width: 7vw;
+	height: auto;
+	padding: 5px;
 }
 
 .southernimage {
-  width: 5vw;
-  padding: 1vw;
-  height: auto;
+	width: 5vw;
+	padding: 1vw;
+	height: auto;
 }
 
 .soon {
-  padding: 5px;
-  color: red;
-  font-weight: bolder;
- animation: blinker 1s linear infinite alternate;
+	padding: 5px;
+	color: red;
+	font-weight: bolder;
+	animation: blinker 1s linear infinite alternate;
 
 }
 
 
 
 .hourmin {
-  color: white;
+	color: white;
 
-  font-weight: bolder;
-  font-size: 5vw;
-  justify-content: center;
-  padding-left: 15vw;
+	font-weight: bolder;
+	font-size: 5vw;
+	justify-content: center;
+	padding-left: 15vw;
 }
 
 .bubble {
-  padding: 8px;
+	padding: 8px;
 
-  border-radius: 45px;
+	border-radius: 45px;
 
 
 }
 
 .timecontainer {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  border-radius: 10px;
-  background-color: rgba(22, 33, 62, 1);
-  max-width: 45vw;
-  min-width: 45vw;
-  margin: 2vw;
-  flex-wrap: wrap;
-  box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
-  padding-top: 2vw;
-  padding-right: 2vw;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	border-radius: 10px;
+	background-color: rgba(22, 33, 62, 1);
+	max-width: 45vw;
+	min-width: 45vw;
+	margin: 2vw;
+	flex-wrap: wrap;
+	box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
+	padding-top: 2vw;
+	padding-right: 2vw;
 
 }
 
 .newstext {
-  padding: .1vw;
-  padding-left: .5vw;
+	padding: .1vw;
+	padding-left: .5vw;
 }
 
 .newsrow {
-  display: flex;
-  flex-direction: row;
-  border-radius: 10px;
-  align-items: center;
-  justify-content: space-between;
-  background-color: rgba(22, 33, 62, 1);
-  max-width: 46vw;
-  min-width: 46vw;
-  box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
-  margin: auto;
-  max-height: 5vw;
-  font-weight: bolder;
-  color: white;
-  font-size: 1.35vw;
-  bottom: 1vw;
+	display: flex;
+	flex-direction: row;
+	border-radius: 10px;
+	align-items: center;
+	justify-content: space-between;
+	background-color: rgba(22, 33, 62, 1);
+	max-width: 46vw;
+	min-width: 46vw;
+	box-shadow: 5px 5px 10px 0px rgba(233, 69, 96, 0.5);
+	margin: auto;
+	max-height: 5vw;
+	font-weight: bolder;
+	color: white;
+	font-size: 1.35vw;
+	bottom: 1vw;
 
 
 
 }
 
 .airlogo {
-  height: 4vh;
-  width: auto;
-  padding-top: 1.5vh;
-  padding-right: 2vw;
+	height: 4vh;
+	width: auto;
+	padding-top: 1.5vh;
+	padding-right: 2vw;
 
 }
 
 .band {}
 
 .AirQual {
-  color: white;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
+	color: white;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
 }
 
 .news {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  height: 8vw;
-  margin: auto;
-  width: 46vw;
-  gap: 200vw;
-  max-height: 5vw;
-  position: absolute;
-  bottom: 3vw;
-  right: 2vw;
-  overflow-y: auto;
-  scroll-snap-type: y mandatory;
-  scrollbar-width: none;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	height: 8vw;
+	margin: auto;
+	width: 46vw;
+	gap: 200vw;
+	max-height: 5vw;
+	position: absolute;
+	bottom: 3vw;
+	right: 2vw;
+	overflow-y: auto;
+	scroll-snap-type: y mandatory;
+	scrollbar-width: none;
 
 
 
@@ -370,10 +367,15 @@ body {
 }
 
 #page {
-  overflow-y: hidden;
-}
-@keyframes blinker {
-  from { opacity: 1; }
-  to { opacity: 0; }
+	overflow-y: hidden;
 }
 
+@keyframes blinker {
+	from {
+		opacity: 1;
+	}
+
+	to {
+		opacity: 0;
+	}
+}
