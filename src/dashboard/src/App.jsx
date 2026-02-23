@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 import buslogo from "/bus.svg";
-import logo from "/south-western-railway-seeklogo.png";
+import logo from "/swrlogo.png";
 import aqi_logo from "/AQI.png";
 const TFL_LINE_COLORS = {
 	"Bakerloo": "#B36305",
@@ -324,10 +324,10 @@ function Row({ time1, time2, line, destination }) {
 			<td className="line">{line}</td>
 			<td className="destination">{destination}</td>
 			<td className={time1kind}>
-				<span className={bubble1}>{time1}</span>
+				<span className={time1kind}>{time1}</span>
 			</td>
 			<td className={time2kind}>
-				<span className={bubble2}>{time2}</span>
+				<span className={time2kind}>{time2}</span>
 			</td>
 		</tr>
 	);
